@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Primeiro Código</title>
+  <link rel="stylesheet" href="src/css/generator.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💻 Meu Primeiro Código</h1>
+    <p class="subtitle">Digite seu primeiro comando abaixo e veja a mágica acontecer!</p>
+
+    <div class="terminal">
+      <div class="output" id="output"></div>
+      <div class="input-line">
+        <span class="prompt">&gt;&gt;&gt;</span>
+        <input type="text" id="codigo" placeholder='Ex: print("Olá, mundo!")' />
+      </div>
+    </div>
+
+    <button id="executar">Executar Código ▶️</button>
+
+    <p id="mensagemFinal"></p>
+  </div>
+
+  <script src="src/js/generator.js"></script>
+</body>
+</html>
