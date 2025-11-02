@@ -1,0 +1,84 @@
+body {
+  background-color: #050f26;
+  color: #c9d1d9;
+  font-family: 'Fira Code', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+h1 {
+  color: #58a6ff;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  color: #8b949e;
+}
+
+.terminal {
+  background: #161b22;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  min-height: 200px;
+}
+
+.output {
+  margin-bottom: 10px;
+  min-height: 40px;
+  color: #9aff9a;
+  white-space: pre-wrap;
+}
+
+.input-line {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.prompt {
+  color: #58a6ff;
+}
+
+input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  flex: 1;
+}
+
+button {
+  margin-top: 20px;
+  background: #238636;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#mensagemFinal {
+  margin-top: 20px;
+  color: #58a6ff;
+  font-weight: bold;
+  min-height: 24px;
+}
