@@ -8,3 +8,12 @@ function limparTerminal() {
   if (mensagemFinal) mensagemFinal.textContent = '';
 }
 
+async function digitarLinha(texto, tipo = 'normal') {
+  const linha = document.createElement('div');
+  linha.className = `linha ${tipo}`;
+  linha.textContent = texto;
+  outputEl.appendChild(linha);
+  outputEl.scrollTop = outputEl.scrollHeight;
+  await new Promise(r => setTimeout(r, 60));
+}
+
