@@ -90,3 +90,33 @@ async function interpretarComando(codigo) {
 
   await digitarLinha(`Comando "${codigo}" não reconhecido. Digite "ajuda" para ver opções.`, 'erro');
 }
+
+function executarAtual() {
+  const codigo = inputEl ? inputEl.value : '';
+  if (inputEl) inputEl.value = '';
+  if (codigo) digitarLinha(`>>> ${codigo}`, 'prompt');
+  interpretarComando(codigo);
+}
+
+if (executarBtn) {
+  executarBtn.addEventListener('click', executarAtual);
+}
+if (inputEl) {
+  inputEl.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      executarAtual();
+    }
+  });
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  if (!outputEl) console.warn('Elemento .output não encontrado no DOM.');
+  if (!inputEl) console.warn('Elemento .input-line input não encontrado no DOM.');
+
+  try {
+    await digitarLinha('Bem vindo ao terminal! Digite "ajuda" para ver opções.', 'sistema');
+  } catch (e) {
+    console.warn('Não foi possível escrever mensagem inicial no terminal.', e);
+  }
+});
